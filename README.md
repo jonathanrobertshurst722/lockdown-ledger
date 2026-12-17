@@ -1,6 +1,6 @@
 # Lockdown Ledger
 
-An open, plain-language security audit kit for small organizations, solo founders, trades businesses, and community groups that store sensitive information in consumer cloud tools and cannot afford a security consultancy.
+An open, plain-language security audit kit for small organizations, solo founders, trades businesses, and local groups.
 
 ## What it does
 - Guides a non-technical owner through finding exposed files, public sharing links, and forgotten accounts
@@ -17,6 +17,9 @@ An open, plain-language security audit kit for small organizations, solo founder
 Template release. Guided workflows, facilitator guide, and workshop materials in development.
 
 ## License
-Openly licensed for community reuse. See LICENSE.
 
-The CC BY 4.0 license applies exclusively to the materials expressly released in this public repository. Unpublished software, proprietary operational systems, private datasets, internal research and confidential records are excluded from this license.
+Copyright © 2026 **Jonathan Roberts Hurst**.
+
+The designated public **Lockdown Ledger** materials in this repository—specifically `README.md`, the blank audit template, and `LICENSE`—are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). See the [`LICENSE`](./LICENSE) file for scope and terms.
+
+This license applies **exclusively** to those designated public materials. It does **not** cover unpublished software, proprietary operational systems, private datasets, internal research, or confidential records.
