@@ -1,6 +1,6 @@
 # Lockdown Ledger
 
-An open, plain-language security audit kit for small organizations, solo founders, trades businesses, and local groups.
+An open, plain-language security audit kit for small organizations, solo founders, trades businesses, and community groups that store sensitive information in consumer cloud tools and cannot afford a security consultancy.
 
 ## What it does
 - Guides a non-technical owner through finding exposed files, public sharing links, and forgotten accounts
